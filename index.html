@@ -1,23 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kristian Ole Rørbye – CEO of Move Marketing</title>
-<meta name="description" content="Kristian Ole Rørbye – CEO of Move Marketing, online entrepreneur writing about SEO, content and online business.">
+<title>Wørdle guide – ordfinder og bedste startord til dansk Wordle</title>
+<meta name="description" content="Gratis Wørdle-guide til dansk Wordle: de bedste startord, en konkret strategi og en hurtig ordfinder med danske 5-bogstavsord. Spil dagens runde på wørdle.nu.">
 <meta name="robots" content="index, follow">
-<style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:48px 20px;line-height:1.7;color:#1f2933;background:#fafafa}
-h1{font-size:2rem;margin-bottom:.2em}
-.sub{color:#52606d;margin-top:0}
-a{color:#0b6bcb}
-footer{margin-top:48px;font-size:.85rem;color:#7b8794}
-</style>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<h1>Kristian Ole Rørbye</h1>
-<p class="sub">CEO of Move Marketing</p>
-<p>I'm Kristian Ole Rørbye, CEO of Move Marketing. I came to Thailand in 2009 and started Move Marketing in 2010. Today I'm an online entrepreneur writing about SEO, content and online business, and I run a portfolio of niche websites across several European markets. You can read more about my work on the personal website of <a href="https://kristianole.com/">Kristian Ole Rørbye</a>.</p>
-<footer>© Kristian Ole Rørbye</footer>
+<header class="top">
+  <div class="inner">
+    <p class="brand">Nordic Guides</p>
+    <p class="tag">Dansk Wordle</p>
+  </div>
+</header>
+
+<main class="inner">
+  <section class="hero">
+    <h1>Wørdle guide</h1>
+    <p class="dek">Ordfinder, bedste startord og strategi til dansk Wordle</p>
+    <p class="lead">Et stærkt første gæt og et overblik over de bogstaver, du allerede kender, er ofte nok til at lande dagens ord. Her får du en kort guide til åbningen, en række konkrete tip og en ordfinder, der filtrerer danske fem-bogstavsord, mens du spiller. Selve spillet ligger på <a href="https://xn--wrdle-vua.nu/">Wørdle</a> – denne side er hjælpemidlet ved siden af brættet.</p>
+  </section>
+
+  <section aria-labelledby="startord-title">
+    <h2 id="startord-title">De bedste startord</h2>
+    <p>Et godt åbningsord skal afdække de bogstaver, der oftest optræder i danske 5-bogstavsord, og det skal helst ikke gentage et bogstav. I den åbne danske ordliste bag ordfinderen her – 5.087 fem-bogstavsord – indgår E i 62&nbsp;% af ordene. Derefter kommer N (34&nbsp;%), R (33&nbsp;%), A (32&nbsp;%), S (30&nbsp;%), L (28&nbsp;%) og T (26&nbsp;%). Fem åbninger, der rammer den kerne, er:</p>
+    <ol class="openers">
+      <li>
+        <span class="tiles" aria-hidden="true"><b>S</b><b>N</b><b>A</b><b>R</b><b>E</b></span>
+        <div>
+          <h3>SNARE</h3>
+          <p>Fem af de syv mest udbredte bogstaver i ét ord. Et sikkert første træk, hvis du kun vil huske ét startord.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tiles" aria-hidden="true"><b>T</b><b>R</b><b>A</b><b>N</b><b>E</b></span>
+        <div>
+          <h3>TRANE</h3>
+          <p>T er et typisk begyndelsesbogstav, og E er den mest almindelige afslutning. N og R dækker midten af mange danske ord.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tiles" aria-hidden="true"><b>R</b><b>A</b><b>S</b><b>T</b><b>E</b></span>
+        <div>
+          <h3>RASTE</h3>
+          <p>En klassisk blanding af R, A, S, T og E. God, hvis du gerne vil have T med allerede i første gæt.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tiles" aria-hidden="true"><b>L</b><b>A</b><b>N</b><b>S</b><b>E</b></span>
+        <div>
+          <h3>LANSE</h3>
+          <p>Får L med fra start. L overses ofte i åbningen, selv om det ligger lige efter S på hyppighedslisten.</p>
+        </div>
+      </li>
+      <li>
+        <span class="tiles" aria-hidden="true"><b>R</b><b>A</b><b>S</b><b>L</b><b>E</b></span>
+        <div>
+          <h3>RASLE</h3>
+          <p>Samme kerne som RASTE, men tester L i stedet for T. Brug den, hvis du hellere vil afdække L tidligt.</p>
+        </div>
+      </li>
+    </ol>
+    <p>Vil du typisk bruge to gæt på ren information, så vælg to ord uden fælles bogstaver – for eksempel SNARE + PILOT eller RASTE + BLIND. På den måde har du testet ti forskellige, hyppige bogstaver, før du begynder at jagte selve løsningen.</p>
+  </section>
+
+  <section class="finder-wrap" aria-labelledby="finder-title">
+    <h2 id="finder-title">Ordfinder til Wørdle</h2>
+    <p>Skriv de grønne bogstaver på deres plads. Tilføj bogstaver, der findes i ordet, men hvor pladsen endnu er ukendt, og udeluk de grå. Listen opdateres, mens du skriver, og kører kun i din browser.</p>
+
+    <form id="finder" class="finder" action="#" method="get">
+      <fieldset>
+        <legend>Kendt plads (grønne)</legend>
+        <div class="slots" id="slots">
+          <label>1 <input id="g0" name="g0" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Bogstav på plads 1"></label>
+          <label>2 <input id="g1" name="g1" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Bogstav på plads 2"></label>
+          <label>3 <input id="g2" name="g2" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Bogstav på plads 3"></label>
+          <label>4 <input id="g3" name="g3" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Bogstav på plads 4"></label>
+          <label>5 <input id="g4" name="g4" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" inputmode="text" aria-label="Bogstav på plads 5"></label>
+        </div>
+      </fieldset>
+      <div class="pair">
+        <label class="field">Indeholder (gule)
+          <input id="has" name="has" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="f.eks. rn" aria-describedby="has-hint">
+        </label>
+        <label class="field">Udeluk (grå)
+          <input id="not" name="not" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="f.eks. iouk">
+        </label>
+      </div>
+      <p id="has-hint" class="fine">Gentag et gult bogstav, hvis ordet skal have flere af det – for eksempel AA, når du ved, der er to A’er. Æ, Ø og Å kan skrives direkte.</p>
+      <div class="bar">
+        <p id="status" class="status" role="status">Indtast et par bogstaver for at filtrere listen.</p>
+        <button type="reset" class="reset" id="reset">Nulstil</button>
+      </div>
+      <div id="results" class="results" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <article>
+    <h2>Strategi: fra første gæt til sidste felt</h2>
+    <p>Wørdle er den danske udgave af Wordle. Du har seks forsøg til at finde et gyldigt dansk ord på fem bogstaver, inklusive Æ, Ø og Å. Efter hvert gæt bliver felterne grønne, gule eller grå, og det er de farver, ordfinderen her oversætter til et filter. På <a href="https://xn--wrdle-vua.nu/">wørdle.nu</a> kommer der et nyt ord hver nat ved midnat, og du kan spille videre i en ubegrænset tilstand, når dagens runde er slut.</p>
+
+    <h3>Åbningen</h3>
+    <p>Første gæt handler sjældent om at ramme ordet. Det handler om at få så mange ja/nej-svar som muligt. Derfor er et ord med fem forskellige, hyppige bogstaver bedre end et kreativt ord med Y, C eller dobbeltkonsonant. Hvis første gæt kun giver grå felter, så gå videre med et andet informationsord i stedet for at gætte i blinde på sjældne mønstre.</p>
+
+    <h3>Midtspillet</h3>
+    <p>Når du har et par grønne eller gule felter, skifter opgaven: nu skal du placere de kendte bogstaver og stadig teste nye. Flyt de gule bevidst til en ny plads i næste gæt, og lad være med at låse et mønster fast for tidligt. Mange danske fem-bogstavsord ender på E, N, T, R, S eller A, og S er det mest typiske begyndelsesbogstav i listen her. Brug det, når du skal vælge mellem ellers ens forslag.</p>
+
+    <h3>Danske særpræg</h3>
+    <p>Cirka 18&nbsp;% af ordene i listen rummer Æ, Ø eller Å, og cirka en tredjedel har et gentaget bogstav, som i KASSE, KAFFE eller HYGGE. Hvis de almindelige vokaler er afklaret, og listen stadig er lang, så er et gæt med Æ, Ø eller et dobbeltbogstav ofte det, der halverer mulighederne.</p>
+
+    <h2>Otte tip til bedre runder</h2>
+    <ol class="tips">
+      <li>Vælg et fast startord, og hold dig til det. Du bliver hurtigere til at læse farverne, når åbningen er den samme hver dag.</li>
+      <li>Brug andet gæt på nye bogstaver, medmindre du allerede har to eller tre grønne felter at bygge videre på.</li>
+      <li>Genbrug aldrig et gråt bogstav, medmindre farverne har vist, at ordet har flere af samme slags, og den ekstra forekomst er brugt op.</li>
+      <li>Når et bogstav er gult, så prøv det på en ny plads med det samme. Det er spild af et forsøg at lade det stå det samme sted.</li>
+      <li>Kig efter typiske danske endelser som ‑E, ‑EN, ‑ER, ‑ET og ‑EL, især når de første to bogstaver er på plads.</li>
+      <li>Husk de danske tegn, før du kun har ét gæt tilbage. Et sent Ø eller Å er en klassisk faldgrube.</li>
+      <li>Overvej dobbeltbogstav, når fem forskellige bogstaver ikke længere passer på farverne.</li>
+      <li>Er der stadig mange muligheder efter tredje gæt, så lad ordfinderen sortere listen, og vælg et forslag der tester flest åbne pladser.</li>
+    </ol>
+
+    <h2>Ofte stillede spørgsmål</h2>
+    <div class="faq">
+      <details>
+        <summary>Hvad er Wørdle?</summary>
+        <p>Wørdle er et dagligt ordspil på dansk, bygget over samme idé som Wordle: gæt et fem-bogstavsord på seks forsøg, og brug farverne til at styre næste træk. Det spilles gratis i browseren og kræver ikke en konto.</p>
+      </details>
+      <details>
+        <summary>Hvilket startord er det bedste?</summary>
+        <p>Der findes ikke ét facit, men SNARE, TRANE og RASTE ligger konsekvent i toppen, fordi de samler de mest udbredte danske bogstaver uden gentagelser. Vælg det, du selv kan huske, og skift kun, hvis du vil teste L tidligere – så er LANSE eller RASLE gode alternativer.</p>
+      </details>
+      <details>
+        <summary>Gemmer ordfinderen mine gæt?</summary>
+        <p>Nej. Filteret kører lokalt i browseren. Der sendes ikke gæt til en server, og siden bruger hverken cookies eller sporingskode.</p>
+      </details>
+      <details>
+        <summary>Hvorfor vises et ord, som spillet ikke vil have?</summary>
+        <p>Ordfinderen bygger på en åben dansk ordliste og er derfor lidt bredere end visse spillister. Et forslag her er et muligt dansk fem-bogstavsord, ikke en garanti for, at netop dit bræt godkender det. Brug listen som hjælp, og vælg det gæt, du selv synes er mest sandsynligt.</p>
+      </details>
+      <details>
+        <summary>Hvor kan jeg spille dansk Wordle?</summary>
+        <p>Du kan <a href="https://xn--wrdle-vua.nu/">spille Wørdle på dansk</a> på wørdle.nu. Der er dansk tastatur, statistik i din egen browser og et nyt ord hvert døgn.</p>
+      </details>
+    </div>
+  </article>
+</main>
+
+<footer>
+  <div class="inner">
+    <p>Wørdle guide er et uafhængigt, gratis hjælpemiddel til dansk Wordle og er ikke tilknyttet The New York Times. Spil dagens ord på Wørdle.</p>
+    <p>Ordliste udledt af <a href="https://www.stavekontrolden.dk/">Stavekontrolden</a> / Foreningen for frit tilgængelige sprogværktøjer, licenseret under GPL-2.0, LGPL-2.1 og MPL-1.1.</p>
+  </div>
+</footer>
+<script src="words.js"></script>
+<script src="finder.js"></script>
 </body>
 </html>
